@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Georgia, serif">
+<rect width="720" height="330" fill="#f4ecd9"/>
+<text x="40" y="46" font-size="24" fill="#26343b">ARA 602 — Ponte de Calendários</text>
+<text x="40" y="72" font-size="15" fill="#5a6a72">demo local: 10 eventos unificados · 1 duplicado removido · 1 conflito</text>
+<text x="40" y="112" font-size="15" fill="#26343b">familia</text><rect x="150" y="96" width="252" height="24" rx="4" fill="#c9932b"/><text x="412" y="112" font-size="15" fill="#26343b">3 eventos</text>
+<text x="40" y="156" font-size="15" fill="#26343b">pessoal</text><rect x="150" y="140" width="168" height="24" rx="4" fill="#2e7d6b"/><text x="328" y="156" font-size="15" fill="#26343b">2 eventos</text>
+<text x="40" y="200" font-size="15" fill="#26343b">trabalho</text><rect x="150" y="184" width="420" height="24" rx="4" fill="#b5533c"/><text x="580" y="200" font-size="15" fill="#26343b">5 eventos</text>
+<path d="M40 300 Q360 250 680 300" stroke="#8a5a33" stroke-width="5" fill="none"/>
+<line x1="180" y1="300" x2="180" y2="262" stroke="#8a5a33" stroke-width="5"/>
+<line x1="540" y1="300" x2="540" y2="262" stroke="#8a5a33" stroke-width="5"/>
+</svg>
